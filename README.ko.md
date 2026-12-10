@@ -4,6 +4,16 @@
 
 Pirates of Belerion 시나리오의 막힌 결말(바다뱀 미스폰)을 고친다. (출발점: 넥서스 #204)
 
+> ## ⚠️ 신버전(Wartales v1.0.49836)에서는 이 패치가 더 이상 필요하지 않습니다
+>
+> 이 모드는 **구버전 v1.0.48274 기준**으로 작성되었습니다.
+> **신버전 v1.0.49836**(Pirates of Belerion DLC 업데이트)에서 시로게임즈가 이 버그를 **근본 수정**했습니다:
+> - `B1FinalFightGuard1Leader.onInit` 게이트 로직 재작성 — `isEnabled()` 제거 + `vars.reached` 추적 + `B1FinalFightSnakeLeader.isHidden()` 체크
+> - `B1FinalFightSnakeLeader.onInit`에 `roamingTeleportToPosition("B1SnakeFightSnake")` 추가 → "뱀이 맵 밖으로 텔레포트" 버그도 수정
+>
+> → 바다뱀 미스폰 버그가 **바닐라에서 해결**되었습니다. 또한 이 모드는 `expectedSha256`(구버전 prefab 해시) 가드가 있어 **신버전에서는 설치가 자동 중단**됩니다.
+> **따라서 신버전에서는 이 모드를 설치할 필요가 없습니다.**
+
 ## 설치 / 다운로드
 
 1. 이 저장소의 **Releases** 에서 최신 `belerion-serpent-fix.zip` 을 내려받는다.

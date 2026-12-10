@@ -4,6 +4,16 @@
 
 Fixes the blocked Pirates of Belerion finale where the sea serpent never spawns. (Starting point: Nexus mod #204.)
 
+> ## ⚠️ Not needed on the new version (Wartales v1.0.49836)
+>
+> This mod was written for the **old version v1.0.48274**.
+> In **v1.0.49836** (Pirates of Belerion DLC update), Shiro Games **fixed this bug at the root**:
+> - Rewrote `B1FinalFightGuard1Leader.onInit`'s gate logic (removed `isEnabled()`, added `vars.reached` tracking + a `B1FinalFightSnakeLeader.isHidden()` check)
+> - Added `roamingTeleportToPosition("B1SnakeFightSnake")` to `B1FinalFightSnakeLeader.onInit` → also fixes the "serpent teleports outside the map" bug
+>
+> → The missing-sea-serpent bug is **fixed in vanilla**. Also, this mod carries an `expectedSha256` guard (old-version prefab hash), so **installation aborts automatically on the new version**.
+> **You do not need to install this mod on the new version.**
+
 ## Install / Download
 
 1. Download the latest `belerion-serpent-fix.zip` from the **Releases** of this repository.
