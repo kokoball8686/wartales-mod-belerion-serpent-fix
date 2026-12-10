@@ -7,7 +7,7 @@ Pirates of Belerion 시나리오의 막힌 결말(바다뱀 미스폰)을 고친
 > ## ⚠️ 신버전(Wartales v1.0.49836)에서는 이 패치가 더 이상 필요하지 않습니다
 >
 > 이 모드는 **구버전 v1.0.48274 기준**으로 작성되었습니다.
-> **신버전 v1.0.49836**(Pirates of Belerion DLC 업데이트)에서 시로게임즈가 이 버그를 **근본 수정**했습니다:
+> **신버전 v1.0.49836**(Knights of Fardensa DLC 업데이트)에서 시로게임즈가 이 버그를 **근본 수정**했습니다:
 > - `B1FinalFightGuard1Leader.onInit` 게이트 로직 재작성 — `isEnabled()` 제거 + `vars.reached` 추적 + `B1FinalFightSnakeLeader.isHidden()` 체크
 > - `B1FinalFightSnakeLeader.onInit`에 `roamingTeleportToPosition("B1SnakeFightSnake")` 추가 → "뱀이 맵 밖으로 텔레포트" 버그도 수정
 >
